@@ -103,7 +103,7 @@ public class MainActivity extends AppCompatActivity {
         btnFilterN4.setOnClickListener(v -> selectFilter("N4", btnFilterN4));
         btnFilterFav.setOnClickListener(v -> selectFilter("FAVORITE", btnFilterFav));
 
-        // Tạm thông báo cho 2 nút sẽ làm ở Bước 3 & Bước 4
+        // Tạm thông báo cho 2 nút
         fabAddKanji.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, AddEditKanjiActivity.class);
             startActivity(intent);
